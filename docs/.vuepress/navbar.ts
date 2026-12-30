@@ -150,11 +150,11 @@ export default defineNavbarConfig([
             icon: "vscode-icons:file-type-rollup",
             link: "/notes/Rollup/",
           },
-          // {
-          //   text: "Gulp",
-          //   icon: "vscode-icons:file-type-gulp",
-          //   link: "/notes/Gulp/",
-          // },
+          {
+            text: "Gulp",
+            icon: "vscode-icons:file-type-gulp",
+            link: "/notes/Gulp/",
+          },
           {
             text: "Grunt",
             icon: "vscode-icons:file-type-grunt",
