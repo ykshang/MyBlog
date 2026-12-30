@@ -27,7 +27,7 @@
     ]
   },
   "dependencies": {
-    "@vuepress/shiki-twoslash": "2.0.0-rc.121",
+    "@vuepress/shiki-twoslash": "2.0.0-rc.123",
     "echarts": "^6.0.0",
     "element-plus": "^2.13.2",
     "mermaid": "^11.12.2"
